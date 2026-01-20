@@ -1,6 +1,7 @@
 import gradio as gr
 import pandas as pd
 import pickle
+import sklearn
 
 # Load the trained model
 with open("diabetes_rf_pipeline.pkl", "rb") as f:
